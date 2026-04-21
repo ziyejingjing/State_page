@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>专业灯具批发 | 家用照明 | 工程灯具定制</title>
+    <meta name="description" content="主营室内灯具、户外照明、工程灯具、全屋灯饰定制，款式齐全，工厂直供，性价比高，全国发货。">
+    <meta name="keywords" content="灯具,照明,灯饰,家用灯具,工程灯,LED灯具批发">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:"微软雅黑",sans-serif;color:#333;line-height:1.6;}
+        a{text-decoration:none;color:inherit;}
+        .container{width:90%;max-width:1200px;margin:0 auto;}
+
+        /* 头部 */
+        header{background:#222;color:#fff;padding:15px 0;}
+        .head-box{display:flex;justify-content:space-between;align-items:center;}
+        .logo{font-size:24px;font-weight:bold;}
+        .nav a{margin:0 15px;}
+
+        /* 轮播横幅 */
+        .banner{background:#f5f5f5;height:400px;display:flex;align-items:center;
+        justify-content:center;background:url('https://picsum.photos/id/1048/1920/800') center/cover no-repeat;
+        color:#fff;text-align:center;}
+        .banner h2{font-size:42px;margin-bottom:15px;text-shadow:0 0 10px #000;}
+        .banner p{font-size:18px;text-shadow:0 0 5px #000;}
+
+        /* 优势 */
+        .about{padding:60px 0;background:#fff;}
+        .title{text-align:center;font-size:30px;margin-bottom:40px;color:#222;}
+        .about-list{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+        .about-item{text-align:center;padding:20px;border:1px solid #eee;}
+        .about-item h3{margin:15px 0;color:#0066cc;}
+
+        /* 产品展示 */
+        .product{padding:60px 0;background:#f9f9f9;}
+        .product-list{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+        .product-item{background:#fff;overflow:hidden;}
+        .product-item img{width:100%;height:220px;object-fit:cover;}
+        .product-item .text{padding:15px;text-align:center;}
+
+        /* 联系我们 */
+        .contact{padding:60px 0;background:#222;color:#fff;text-align:center;}
+        .contact p{font-size:18px;margin:10px 0;}
+
+        /* 底部 */
+        footer{background:#111;color:#999;text-align:center;padding:20px 0;font-size:14px;}
+
+        /* 自适应 */
+        @media (max-width:768px){
+            .about-list,.product-list{grid-template-columns:repeat(2,1fr);}
+            .banner h2{font-size:28px;}
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header>
+        <div class="container head-box">
+            <div class="logo">精工照明灯具</div>
+            <nav class="nav">
+                <a href="#home">首页</a>
+                <a href="#about">产品优势</a>
+                <a href="#product">产品展示</a>
+                <a href="#contact">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 横幅 -->
+    <section class="banner" id="home">
+        <div>
+            <h2>一站式灯具采购 工厂直供</h2>
+            <p>家用灯饰 / 工程照明 / 户外灯具 定制批发</p>
+        </div>
+    </section>
+
+    <!-- 优势介绍 -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="title">我们的优势</h2>
+            <div class="about-list">
+                <div class="about-item">
+                    <h3>工厂直供</h3>
+                    <p>源头厂家出货，省去中间商，价格更低</p>
+                </div>
+                <div class="about-item">
+                    <h3>款式齐全</h3>
+                    <p>吸顶灯、吊灯、筒灯、户外灯、工程灯全覆盖</p>
+                </div>
+                <div class="about-item">
+                    <h3>售后保障</h3>
+                    <p>质量严格质检，全国发货，售后无忧</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示 -->
+    <section class="product" id="product">
+        <div class="container">
+            <h2 class="title">热门灯具产品</h2>
+            <div class="product-list">
+                <div class="product-item">
+                    <img src="https://picsum.photos/id/141/600/400" alt="客厅吸顶灯">
+                    <div class="text">现代简约吸顶灯</div>
+                </div>
+                <div class="product-item">
+                    <img src="https://picsum.photos/id/142/600/400" alt="轻奢吊灯">
+                    <div class="text">轻奢装饰吊灯</div>
+                </div>
+                <div class="product-item">
+                    <img src="https://picsum.photos/id/143/600/400" alt="筒灯射灯">
+                    <div class="text">嵌入式筒灯射灯</div>
+                </div>
+                <div class="product-item">
+                    <img src="https://picsum.photos/id/144/600/400" alt="户外路灯">
+                    <div class="text">户外防水照明灯具</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="title">联系我们</h2>
+            <p>咨询热线：138-0000-0000</p>
+            <p>微信同号 | 工程批量可定制报价</p>
+            <p>地址：全国发货 线上咨询下单</p>
+        </div>
+    </section>
+
+    <!-- 底部 -->
+    <footer>
+        <div class="container">
+            <p>© 2025 精工照明灯具 版权所有 | 灯具批发定制</p>
+        </div>
+    </footer>
+</body>
+</html>
